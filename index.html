@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Swastik Bimal Bhattacharya</title>
+<meta name="description" content="Swastik Bimal Bhattacharya is a PhD candidate in electrical engineering at UT Dallas working on reliable AI hardware, bit-flip attacks on language models and efficient long-context inference.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600;700&family=Caveat:wght@600&family=Source+Sans+3:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light;--bg:#fff;--ink:#20335b;--soft:#546488;--line:#dee5f4;--field:#fafbfe;--cop:#93abdf;--red:#4263b0;--mark:#3b5aa6;--sun:#b7c7ec}
+
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:24px}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Familjen Grotesk",system-ui,sans-serif;font-weight:600;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(36px,5vw,52px)}h2{font-size:clamp(30px,3.6vw,40px)}h3{font-size:21px;line-height:1.2}
+p{margin:0;max-width:66ch}a{color:inherit;text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.band{padding:clamp(48px,6vw,84px) max(16px,5vw,calc(50vw - 620px))}.field{background:var(--field)}
+.soft{color:var(--soft)}button{font:inherit;cursor:pointer}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+.bar{background:var(--field);border-bottom:1px solid #20335b40;padding:0 max(16px,5vw,calc(50vw - 620px))}
+nav{display:flex;gap:clamp(18px,2.6vw,32px);overflow-x:auto;scrollbar-width:none}nav a{flex:none;padding:15px 0 12px;font-weight:600;text-decoration:none;border-bottom:4px solid transparent}nav a:hover{border-color:#20335b40}nav a[aria-current]{border-color:var(--mark)}nav a:focus-visible{outline-offset:-3px}
+nav .me{margin-left:auto;font-family:"Familjen Grotesk",sans-serif}@media(max-width:1040px){nav .me{display:none}}
+.top{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(36px,5vw,72px);align-items:center}
+.intro{display:grid;gap:20px}.intro p{font-size:19px}.links{display:flex;flex-wrap:wrap;gap:4px 22px}.links a{padding:9px 0;font-weight:600;overflow-wrap:anywhere}
+.pkg{position:relative;padding:22px;--p:repeating-linear-gradient(90deg,transparent 0 10px,#8099d2 10px 22px,transparent 22px 32px)}
+.pkg::before{content:"";position:absolute;inset:0 44px;background:var(--p)}
+.pkg::after{content:"";position:absolute;inset:44px 0;background:repeating-linear-gradient(transparent 0 10px,#8099d2 10px 22px,transparent 22px 32px)}
+.chip{position:relative;z-index:1;background:#fff;border:2px solid var(--ink);border-radius:14px;padding:clamp(16px,2.4vw,28px);box-shadow:10px 12px 0 #20335b26}
+.read{display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap}
+.read output{font:600 clamp(32px,4.4vw,50px)/1 "Familjen Grotesk",sans-serif;font-variant-numeric:tabular-nums}
+#reset{background:none;color:inherit;border:2px solid var(--ink);border-radius:22px;min-height:44px;padding:0 14px}
+#wts{display:flex;align-items:end;gap:3px;height:120px;margin:18px 0;border-bottom:2px solid var(--ink)}
+#wts i{flex:1;background:var(--cop);min-height:1px;transition:height .35s}#wts i.me{background:var(--ink)}#wts i.hit{background:#6f8dcd}
+#bits{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:5px}
+#bits button{height:48px;padding:0;border:2px solid var(--ink);border-radius:10px;background:#fff;color:var(--ink);font:600 20px "Familjen Grotesk",sans-serif}
+#bits button.on{background:var(--sun)}#bits button.hit{background:var(--red);border-color:var(--red);color:#fff}
+#bits button.hint{box-shadow:0 0 0 4px #6f8dcd}
+#say{margin-top:16px;font-size:16px;min-height:4.7em}
+@media(max-width:860px){.top{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:420px){.pkg{margin-inline:-8px;padding:16px}}
+</style>
+<header class="bar"><nav id="tabs" aria-label="Pages"><a href="#home">Home</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#outside-the-lab">Outside the lab</a><a href="#contact">Contact</a><a class="me" href="#home" hidden>Swastik Bimal Bhattacharya</a></nav></header>
+<main>
+<div data-v="home"><section class="band field hero">
+<div class="top">
+<div class="intro"><h1>Swastik Bimal Bhattacharya</h1>
+<p>I study how AI models and the chips that run them fail, and how to build ones that hold up. My work covers bit-flip attacks on language models, fault-resilient accelerators and efficient long-context inference.</p>
+<p>PhD candidate in electrical engineering at The University of Texas at Dallas.</p>
+<div class="links"><a href="mailto:SwastikBimal.Bhattacharya@utdallas.edu">SwastikBimal.Bhattacharya@utdallas.edu</a><a href="https://www.linkedin.com/in/swastik-bhattacharya/">LinkedIn</a><a href="https://orcid.org/0000-0003-2904-9388">ORCID</a></div></div>
+<div class="pkg"><div class="chip" role="group" aria-label="Bit-flip demonstration">
+<div class="read"><div><div>One model weight</div><output id="val">0.0415</output></div><button id="reset">Reset bits</button></div>
+<div id="wts" aria-hidden="true"></div><div id="bits"></div>
+<p id="say" aria-live="polite"></p></div></div>
+</div></section></div>
+
+<div data-v="research">
+<style>
+.res{display:grid;gap:clamp(40px,5vw,64px);margin-top:36px}.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px clamp(32px,5vw,72px);align-items:center}
+.row>div:first-child{display:grid;gap:12px}.row h3{font-size:26px}
+.big{font:600 clamp(60px,9vw,108px)/.95 "Familjen Grotesk",sans-serif;color:var(--mark)}
+.bars{display:grid;gap:14px}.bars b{display:block;height:30px;background:var(--cop);margin-top:4px;border-radius:0 15px 15px 0}.bars b.z{width:4px;background:var(--red)}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.trio .big{font-size:clamp(32px,4.6vw,56px)}
+.now{margin:0;padding:0;list-style:none;columns:2;column-gap:clamp(32px,5vw,72px)}.now li{break-inside:avoid;padding-bottom:18px}
+@media(max-width:700px){.row{grid-template-columns:minmax(0,1fr)}.now{columns:1}}
+</style>
+<section class="band"><h2>Research</h2><div class="res">
+<div class="row"><div><h3>Breaking language models with a few flipped bits</h3><p>AttentionBreaker is an evolutionary search that finds the handful of bits a model cannot afford to lose. Three flips take LLaMA3-8B from 67.3% to 0% on the MMLU benchmark. LLaMA3.3-70B falls from 86% to 0% with one.</p><p><a href="https://openreview.net/forum?id=2ekgTdBOZo">Read the paper in TMLR</a></p></div>
+<div class="bars"><div>LLaMA3-8B, intact: 67.3%<b style="width:67.3%"></b></div><div>After 3 bit-flips: 0%<b class="z"></b></div><div>LLaMA3.3-70B, intact: 86%<b style="width:86%"></b></div><div>After 1 bit-flip: 0%<b class="z"></b></div></div></div>
+<div class="row"><div><h3>Accelerators that tolerate faults</h3><p>ResCiM is a floating-point compute-in-memory accelerator designed around its most fault-sensitive computation stages. ResFP4 carries the same goal into 4-bit quantization, using outlier-aware scaling to keep language models accurate on faulty hardware.</p><p><a href="https://doi.org/10.1109/TCASAI.2026.3699496">Read the ResCiM paper in IEEE TCAS-AI</a></p></div>
+<div><div class="big">49×</div><p>lower accuracy degradation, at best, under single-adder faults in a 4096-MAC architecture</p></div></div>
+<div class="row"><div><h3>Longer context in less memory</h3><p>At Nokia Bell Labs I built a training-free way to compress the KV-cache using signal processing: an adaptive cosine transform for storage and Haar wavelets to route attention. It runs at 128K context lengths while staying competitive on long-context benchmarks.</p></div>
+<div class="trio"><div><div class="big">11.7×</div>fewer attention scoring computations, at best</div><div><div class="big">1.7×</div>faster decoding than leading baselines, at best</div><div><div class="big">40.1%</div>less peak GPU memory at 64K context</div></div></div>
+<div><h3 style="font-size:26px;margin-bottom:18px">What I am working on now</h3><ul class="now">
+<li>FPGA accelerators for emerging neural architectures, including CoFrNets</li>
+<li>Fault propagation and adversarial weaknesses in KANs, CoFrNets, LLaDA, Hyena and JEPA</li>
+<li>A multi-agent, LLM-driven framework that automates analog and mixed-signal circuit verification</li>
+<li>A thermal dataset of AI accelerators for detecting hardware Trojans by their heat signatures</li></ul></div>
+</div></section>
+
+<style>
+.earth{background:#fafbfe;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0}
+.earth>div{padding:clamp(40px,6vw,84px) clamp(16px,5vw,72px) clamp(40px,6vw,84px) max(16px,5vw,calc(50vw - 620px));display:grid;gap:16px;align-content:center}
+.earth svg{width:100%;height:100%;min-height:340px;display:block}
+@media(max-width:800px){.earth{grid-template-columns:minmax(0,1fr)}.earth svg{height:auto;min-height:0}}
+</style>
+<section class="earth" aria-labelledby="eo"><div><h2 id="eo">Before chips, satellites</h2><p>My master's thesis found surface water from orbit by listening to GPS signals bounce off it, then checked the result against Sentinel-1 radar and Sentinel-2 optical images.</p><p>I have also used machine learning to sharpen thermal images from 1 km to 30 m detail and to rebuild hyperspectral bands from multispectral ones.</p></div>
+<svg viewBox="0 0 640 480" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A navigation satellite's signal reflects off a lake and is picked up by a second satellite">
+<defs><linearGradient id="s" x2="0" y2="1"><stop stop-color="#a0b4de"/><stop offset="1" stop-color="#d3dcf0"/></linearGradient><linearGradient id="w" x2="0" y2="1"><stop stop-color="#e7ecf7"/><stop offset="1" stop-color="#5a7cc5"/></linearGradient>
+<g id="sat"><path d="M-62-13h40v26h-40zM22-13h40v26H22z" fill="#869fd4" stroke="#fff" stroke-width="2"/><path d="M-49-13v26M-36-13v26M36-13v26M49-13v26M-22 0h44" stroke="#fff" stroke-width="1.5"/><path d="M-15-19h30v38h-30z" fill="#6f8dcd"/><path d="M4-19h11v38H4z" fill="#597bc5"/></g></defs>
+<path fill="url(#s)" d="M0 0h640v480H0z"/><path fill="#d2dbef" d="M0 318q90-50 190-18t210-14 240 20v174H0z"/><path fill="#b6c5e6" d="M0 356q130-34 260-8t380-16v148H0z"/>
+<path fill="url(#w)" d="M128 408q60-42 190-40t196 34q10 38-172 46t-214-40z"/><path d="M240 398h130M280 414h120M220 426h90" stroke="#fff" stroke-width="3" opacity=".6"/>
+<path fill="#92a9d9" d="M0 440q110-30 210 14t430-10v36H0z"/>
+<path d="M150 118L322 398L498 182" fill="none" stroke="#466cbe" stroke-width="5"/><ellipse cx="322" cy="399" rx="30" ry="8" fill="none" stroke="#466cbe" stroke-width="4"/>
+<use href="#sat" transform="translate(144 100) rotate(-18) scale(1.25)"/><use href="#sat" transform="translate(508 168) rotate(14)"/>
+<g font-family="Source Sans 3,sans-serif" font-size="19" font-weight="600" fill="#20335b"><text x="84" y="44">Navigation satellite</text><text x="452" y="122">Receiver</text></g></svg></section>
+
+</div>
+<div data-v="publications">
+<style>
+.ph{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:18px;margin-bottom:24px}.flt{display:flex;flex-wrap:wrap;gap:8px}
+.flt button{min-height:44px;padding:0 18px;border:2px solid var(--ink);border-radius:22px;background:none;color:var(--ink)}.flt [aria-pressed=true]{background:var(--ink);color:var(--bg)}
+#pubs{list-style:none;margin:0;padding:0}#pubs li{display:grid;grid-template-columns:130px minmax(0,1fr);gap:4px 24px;padding:20px 0;border-top:1px solid var(--line)}#pubs li[hidden]{display:none}
+#pubs .y{font:600 21px/1.2 "Familjen Grotesk",sans-serif}#pubs p{max-width:80ch}
+@media(max-width:600px){#pubs li{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band"><div class="ph"><h2>Publications</h2><div class="flt" id="flt" role="group" aria-label="Filter publications"></div></div><ul id="pubs"></ul></section>
+
+</div>
+<div data-v="experience">
+<style>
+.job{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:8px clamp(24px,5vw,72px);padding:24px 0;border-top:1px solid #20335b40}.job p{max-width:70ch}.jobs{margin-top:28px}
+@media(max-width:700px){.job{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band field"><h2>Experience</h2><div class="jobs" id="jobs"></div></section>
+
+</div>
+<div data-v="education">
+<style>
+.two{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:48px clamp(32px,6vw,88px)}.ed{display:grid;gap:26px;margin-top:26px}.ed p{margin-top:4px}dl{margin:26px 0 0}dt{font-weight:600}dd{margin:2px 0 20px}
+@media(max-width:800px){.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band"><div class="two"><div><h2>Education</h2><div class="ed">
+<div><h3>PhD, Electrical Engineering</h3><p>The University of Texas at Dallas. Ongoing, GPA 4.0/4.0.</p></div>
+<div><h3>MS, Electrical Engineering</h3><p>University of Colorado Boulder, May 2023. GPA 3.84/4.0.</p><p class="soft">Thesis: Remote Sensing Techniques for Surface Water Detection</p></div>
+<div><h3>BTech, Electronics and Communication Engineering</h3><p>Sardar Vallabhbhai National Institute of Technology, Surat, June 2021. CGPA 8.27/10.</p></div></div></div>
+<div><h2>Skills</h2><dl><dt>Languages</dt><dd>Python, C++, C, Verilog, VHDL</dd><dt>Machine learning</dt><dd>PyTorch, TensorFlow, Keras, Scikit-learn, OpenCV</dd><dt>Data and tools</dt><dd>MATLAB, NumPy, Pandas, SQL, Linux, AWS EC2 and S3</dd><dt>Methods</dt><dd>Signal and image processing, optimization, statistical analysis, embedded systems, digital communication</dd></dl></div>
+</div></section>
+
+
+</div>
+<div data-v="outside-the-lab">
+<style>
+.out{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:36px clamp(32px,6vw,88px);align-items:center}.out svg{width:100%;display:block}
+.out h2,.spic h2{margin-bottom:24px}.bl{margin:0;padding-left:22px;max-width:70ch}.bl li{padding:0 0 12px 4px;break-inside:avoid}.bl li::marker{color:var(--mark)}
+.blog{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:44px clamp(24px,4vw,52px);margin-top:40px;padding-bottom:20px}
+.blog article{background:#fff;border:1px solid var(--line);color:var(--ink);padding:14px 14px 20px;box-shadow:5px 7px 0 #20335b26;transform:rotate(var(--t));align-self:start}
+.blog article:nth-child(3n+2){margin-top:26px;margin-bottom:-26px}
+.blog .pic{aspect-ratio:1;display:grid;place-items:center;background:var(--pic);color:var(--ink);overflow:hidden}.blog img{width:100%;height:100%;object-fit:cover;display:block}
+.blog h3{font:600 32px/1 Caveat,"Segoe Print","Bradley Hand",cursive;margin:16px 0 6px}.blog p{line-height:1.45}.blog time{display:block;margin-top:8px;font-size:15px;color:var(--soft)}
+.spic{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:8px clamp(32px,6vw,88px)}
+@media(max-width:860px){.out,.spic{grid-template-columns:minmax(0,1fr)}.blog{grid-template-columns:repeat(2,minmax(0,1fr))}.blog article:nth-child(n){margin-block:0}}@media(max-width:560px){.blog{grid-template-columns:minmax(0,1fr);gap:32px;padding-inline:8px}}
+</style>
+<section class="band field"><div class="out"><div><h2>Music</h2><ul class="bl">
+<li>Trained in Hindustani classical music as both a vocalist and a tabla player</li>
+<li><strong>Classical vocal:</strong> passed the finals with first division, and the intermediate preliminaries with distinction, from the Akhil Bharatiya Gandharva Mahavidyalaya Mandal, Mumbai</li>
+<li><strong>Tabla:</strong> passed the intermediate preliminaries with first division from the same institution</li>
+<li><strong>CU Boulder Festival Chorus:</strong> sang baritone at the Fall Choir Concert and the CU Holiday Festival in 2021</li>
+<li><strong>Raag, the music club at SVNIT Surat:</strong> active member from 2017 to 2021</li></ul></div>
+<svg viewBox="0 0 560 440" role="img" aria-label="A pair of tabla drums: the larger metal bayan and the smaller wooden dayan">
+<defs><linearGradient id="mt"><stop stop-color="#eaeef7"/><stop offset=".45" stop-color="#8fa6d7"/><stop offset="1" stop-color="#5679c4"/></linearGradient><linearGradient id="wd"><stop stop-color="#8ea5d7"/><stop offset="1" stop-color="#6282c8"/></linearGradient></defs>
+<ellipse cx="290" cy="404" rx="250" ry="24" fill="#20335b" opacity=".15"/>
+<path d="M48 164Q36 300 112 378Q168 412 224 378Q300 300 288 164z" fill="url(#mt)"/>
+<path d="M340 148L318 350Q330 396 420 396T522 350L500 148z" fill="url(#wd)"/>
+<g stroke="#fff" stroke-width="5" fill="none" stroke-linejoin="round"><path d="M50 190L84 340 106 206 138 376 168 212 198 376 230 206 252 340 286 190"/><path d="M340 172L332 356 364 188 372 378 404 194 420 384 436 194 468 378 476 188 508 356 500 172"/></g>
+<g fill="#6f8dcd" stroke="#20335b" stroke-width="2"><rect x="346" y="248" width="22" height="44" rx="8"/><rect x="396" y="258" width="22" height="44" rx="8"/><rect x="446" y="254" width="22" height="44" rx="8"/></g>
+<ellipse cx="168" cy="160" rx="124" ry="48" fill="#466cbe"/><ellipse cx="168" cy="153" rx="120" ry="44" fill="#c9d4ec"/><ellipse cx="168" cy="153" rx="98" ry="34" fill="#eff3fa"/><ellipse cx="196" cy="149" rx="40" ry="14" fill="#20335b"/>
+<ellipse cx="420" cy="146" rx="84" ry="33" fill="#466cbe"/><ellipse cx="420" cy="140" rx="80" ry="30" fill="#c9d4ec"/><ellipse cx="420" cy="140" rx="62" ry="22" fill="#eff3fa"/><ellipse cx="420" cy="140" rx="32" ry="11" fill="#20335b"/>
+<g font-family="Source Sans 3,sans-serif" font-size="19" font-weight="600" fill="var(--ink)" text-anchor="middle"><text x="168" y="90">Bayan</text><text x="420" y="90">Dayan</text></g></svg></div></section>
+<section class="band spic"><h2>SPIC MACAY</h2><ul class="bl">
+<li>The Society for Promotion of Indian Classical Music and Culture Amongst Youth brings India's classical arts to students</li>
+<li>Member of the SVNIT chapter since 2018</li>
+<li>Treasurer of the chapter for the 2019–2020 year</li></ul></section>
+<section class="band field"><h2>Travels</h2><p style="margin-top:12px">Snapshots and short notes from along the way, newest first.</p><div class="blog" id="blog"></div></section>
+</div>
+<div data-v="contact">
+<style>
+.ct{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:36px clamp(32px,6vw,88px);align-items:start}.ct>div{display:grid;gap:16px}
+form{display:grid;gap:20px}label{display:grid;gap:6px;font-weight:600}
+input,textarea{font:400 17px/1.5 "Source Sans 3",system-ui,sans-serif;color:var(--ink);background:#fff;border:2px solid var(--ink);border-radius:10px;padding:11px 14px;width:100%}textarea{min-height:220px;resize:vertical}
+.act{display:flex;flex-wrap:wrap;gap:12px}.act>*{min-height:48px;padding:9px 22px;border:2px solid var(--ink);border-radius:24px;font-weight:600;text-decoration:none;background:#fff;color:var(--ink)}.act a{background:var(--ink);color:#fff}
+#note{min-height:1.6em}
+footer{border-top:1px solid var(--line);padding:20px max(16px,5vw,calc(50vw - 620px))}
+@media(min-width:861px){.hero{min-height:calc(100vh - 124px);display:grid;align-items:center}}
+@media(max-width:800px){.ct{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band field"><div class="ct"><div><h2>Contact</h2><p>Have a research question, a collaboration in mind or an opportunity to share? Write me a message.</p>
+<p>Or email me directly at <a href="mailto:SwastikBimal.Bhattacharya@utdallas.edu" style="font-weight:600;overflow-wrap:anywhere">SwastikBimal.Bhattacharya@utdallas.edu</a></p>
+<div class="links"><a href="https://www.linkedin.com/in/swastik-bhattacharya/">LinkedIn</a><a href="https://orcid.org/0000-0003-2904-9388">ORCID</a></div></div>
+<form id="cf" novalidate><label for="msg-subject">Subject<input id="msg-subject" type="text" maxlength="150" autocomplete="off"></label><label for="msg-text">Message<textarea id="msg-text" maxlength="1500"></textarea></label>
+<div class="act"><a id="msg-send" href="mailto:SwastikBimal.Bhattacharya@utdallas.edu">Open in my email</a><button id="msg-copy" type="button">Copy message</button></div>
+<p id="note" class="soft" role="status">Your email app opens with this message filled in, ready for you to send.</p></form></div></section>
+</div>
+</main>
+<footer>Swastik Bimal Bhattacharya, Richardson, Texas</footer>
+
+<script>{
+const $=i=>document.getElementById(i);
+// Bit-flip demo: a bfloat16 weight (1 sign, 8 exponent, 7 mantissa bits)
+const base=0x3D2A,dv=new DataView(new ArrayBuffer(4));let cur=base;
+const dec=b=>{dv.setUint32(0,b*65536);return dv.getFloat32(0)};
+const near=[.031,.012,.047,.022,.038,.009,.028,.044,.017,.035,.026,0,.019,.041,.011,.033,.024,.046,.015,.037,.029,.008,.04,.021];
+const fmt=v=>{if(!isFinite(v))return String(v);const a=Math.abs(v);if(a!==0&&(a>=1e5||a<1e-3)){const[m,e]=v.toExponential(1).split('e');return `${m} × 10<sup style="font-size:.55em">${+e}</sup>`}return String(+v.toPrecision(3))};
+$('bits').innerHTML=Array.from({length:16},(_,i)=>`<button data-b="${15-i}"></button>`).join('');
+$('wts').innerHTML=near.map((_,i)=>`<i${i==11?' class="me"':''}></i>`).join('');
+const kind=b=>b==15?'sign':b>6?'exponent':'mantissa';
+const draw=()=>{const v=dec(cur),d=cur^base,w=near.map((n,i)=>i==11?Math.abs(v):n),fin=isFinite(v),mx=fin?Math.max(.05,...w):1;
+$('val').innerHTML=fmt(v);
+[...$('wts').children].forEach((e,i)=>{e.style.height=(i==11&&!fin?100:w[i]/mx*100)+'%';if(i==11)e.className=d?'hit':'me'});
+for(const e of $('bits').children){const b=+e.dataset.b,on=cur>>b&1,h=d>>b&1;e.textContent=on;e.className=(on?'on ':'')+(h?'hit ':'')+(!d&&b==14?'hint':'');e.setAttribute('aria-label',`Bit ${b}, ${kind(b)}, value ${on}. Flip`)}
+const r=Math.abs(v/dec(base));
+$('say').textContent=!d?'Each bar is a weight; the dark one is stored in the 16 bits below. Press the outlined bit to flip it.':!fin?'The weight is no longer a usable number, and neither is anything computed from it.':r>100?'One weight now dwarfs every other. Errors like this are how a few flips can break a whole model.':r<.01?'The weight has all but vanished. Models often survive losing one small value.':d==0x8000?'Only the sign changed. The weight keeps its size but now pulls the other way.':'The weight has shifted, but it is still in the range of its neighbours. Try a bit in the top row.'};
+$('bits').onclick=e=>{const b=e.target.closest('button');if(b){cur^=1<<b.dataset.b;draw()}};$('reset').onclick=()=>{cur=base;draw()};draw();
+
+const doi='https://doi.org/',A='AI hardware and LLMs',E='Earth observation',O='Materials';
+const pubs=[
+['Under review',A,'WaveKV: Where Attention Meets Signal Processing for KV-Cache Compression','Bhattacharya, S., Banerjee, A., Basu, K.',''],
+['Under review',A,'ResFP4: Fault-Resilient FP4 Quantization for LLMs','Bhattacharya, S., Jain, D., Srivastava, A., Kundu, S., Das, S., Miftah, S., Raha, A., Basu, K.',''],
+['2026',A,'ResCiM: Exploring Reliability of Hybrid Floating-point Compute-in-Memory Deep Learning Accelerators','Bhattacharya, S., Das, S., Menon, A., Kundu, S., Raha, A., Basu, K.','IEEE Transactions on Circuits and Systems for Artificial Intelligence',doi+'10.1109/TCASAI.2026.3699496'],
+['2025',A,'COBRA: Catastrophic Bit-flip Reliability Analysis of State-Space Models','Das, S., Bhattacharya, S., Kundu, S., Kundu, S., Menon, A., Raha, A., Basu, K.','arXiv preprint','https://arxiv.org/abs/2512.15778'],
+['2025',A,'AttentionBreaker: Adaptive Evolutionary Optimization for Unmasking Vulnerabilities in LLMs through Bit-Flip Attacks','Das, S., Bhattacharya, S., Kundu, S., Kundu, S., Menon, A., Raha, A., Basu, K.','Transactions on Machine Learning Research','https://openreview.net/forum?id=2ekgTdBOZo'],
+['2025',A,'The Fault in Our Chips: A Survey on Edge AI Accelerator Vulnerabilities','Kundu, S., Das, S., Menon, A., Bhattacharya, S., Raha, A., Basu, K.','IEEE Design & Test',doi+'10.1109/MDAT.2025.3637710'],
+['2025',A,'Machine Learning-Driven STL Generation for Enhancing Functional Safety of E/E Systems','Das, S., Bhattacharya, S., Menon, A., Kundu, S., Madhusoodhanan, P., Pillai, P. V., et al., Basu, K.','62nd ACM/IEEE Design Automation Conference (DAC)'],
+['2023',E,'Detection of Surface Water Using Spire Grazing-Angle GNSS-R Data','Bhattacharya, S., Wang, Y., Morton, Y. T. J.','IEEE IGARSS, Pasadena',doi+'10.1109/IGARSS52108.2023.10282025'],
+['2022',E,'Spectral Super-Resolution for Hyperspectral Image Reconstruction Using Dictionary and Machine Learning','Bhattacharya, S., Remane, K., Kindel, B., Tang, G.','IEEE IGARSS, Kuala Lumpur',doi+'10.1109/IGARSS46834.2022.9883055'],
+['2022',O,'Prediction of Electron Band Gap of A2XY6 Perovskite Compounds using Machine Learning','Chaudhary, J., Bhattacharya, S., Heikkonen, J., Kanth, R.','IEEE Photovoltaics Specialists Conference (PVSC), Philadelphia',doi+'10.1109/PVSC48317.2022.9938521'],
+['2022',E,'Super-Resolution of Satellite-Acquired Thermal Image over Urban Area using Machine Learning','Bhattacharya, S., Jain, G. V., Al Bitar, A., Tang, G.','TRISHNA Days, Toulouse'],
+['2020',E,'Change Detection of Incident Light Over Indian Sub-Continent During Covid-19 Lockdown Using Satellite Imaging Data','Bhattacharya, S., Desai, D.','IEEE InGARSS, Ahmedabad',doi+'10.1109/InGARSS48198.2020.9358953']];
+$('pubs').innerHTML=pubs.map(([y,k,t,a,v,u])=>`<li data-k="${k}"><div class="y">${y}</div><div><h3>${u?`<a href="${u}">${t}</a>`:t}</h3><p style="margin-top:6px">${a.replace('Bhattacharya, S.','<strong>Bhattacharya, S.</strong>')}</p>${v?`<p class="soft">${v.replace('&','&amp;')}</p>`:''}</div></li>`).join('');
+$('flt').innerHTML=['All',A,E,O].map((k,i)=>`<button aria-pressed="${!i}">${k}</button>`).join('');
+$('flt').onclick=e=>{const b=e.target.closest('button');if(!b)return;for(const x of $('flt').children)x.setAttribute('aria-pressed',x==b);for(const l of $('pubs').children)l.hidden=b.textContent!='All'&&l.dataset.k!=b.textContent};
+
+// Contact form: hands the message to the visitor's own email app
+const to='SwastikBimal.Bhattacharya@utdallas.edu',sub=$('msg-subject'),txt=$('msg-text'),note=t=>{$('note').textContent=t};
+const link=()=>{$('msg-send').href=`mailto:${to}?subject=${encodeURIComponent(sub.value.trim())}&body=${encodeURIComponent(txt.value.replace(/\n/g,'\r\n'))}`};
+const ok=()=>{if(txt.value.trim())return true;note('Write a message first.');txt.focus();return false};
+$('cf').addEventListener('input',link);$('cf').onsubmit=e=>{e.preventDefault();txt.focus()};
+$('msg-send').onclick=e=>{link();if(!ok())e.preventDefault();else note(`Send it from your email app. If nothing opened, copy the message and email it to ${to}.`)};
+$('msg-copy').onclick=async()=>{if(!ok())return;try{await navigator.clipboard.writeText(`To: ${to}\nSubject: ${sub.value.trim()}\n\n${txt.value}`);note('Message copied. Paste it into an email and send it.')}catch{note(`Copying is blocked here. Select the text and email it to ${to}.`)}};
+
+// Travel photo blog. To add a post: [place, when, note, photo file or data URI, photo description]
+$('blog').innerHTML=[
+['Murray Hill, New Jersey','Summer 2026','A summer at Nokia Bell Labs.'],
+['Richardson, Texas','Since 2024','Home base for the PhD.'],
+['Chandigarh','January to July 2024','Back in India, building soil sensors at CSIR.'],
+['Boulder, Colorado','Until 2023','Grad school at CU, plus a season singing in the Festival Chorus.'],
+['Bengaluru','Summer 2019','A few weeks with aircraft navigation data at DRDO.'],
+['Surat','2017 to 2021','College years at SVNIT, with plenty of music on the side.']
+].map(([h,d,t,src,alt],i)=>`<article style="--t:${[-1.6,1.1,-.7,1.5,-1.2,.8][i%6]}deg;--pic:${['#e6ecf9','#eff3fb','#e9eefa','#f3f6fc','#e2e9f8','#ecf1fb'][i%6]}"><div class="pic">${src?`<img src="${src}" alt="${alt||h}" loading="lazy">`:'Photo coming soon'}</div><h3>${h}</h3><p>${t}</p><time>${d}</time></article>`).join('');
+
+// Tabs: the address hash picks the page
+const views=[...document.querySelectorAll('[data-v]')];
+const show=()=>{const h=location.hash.slice(1),k=views.some(v=>v.dataset.v==h)?h:'home';
+for(const v of views)v.hidden=v.dataset.v!=k;document.body.dataset.page=k;
+for(const a of $('tabs').children){if(a.className=='me'){a.hidden=k=='home';continue}if(a.hash=='#'+k){a.setAttribute('aria-current','page');$('tabs').scrollLeft=a.offsetLeft-$('tabs').offsetLeft-60}else a.removeAttribute('aria-current')}
+scrollTo(0,0)};
+addEventListener('hashchange',show);show();
+
+$('jobs').innerHTML=[
+['Research Assistant','Erik Jonsson School of Engineering and Computer Science, UT Dallas','August 2024 to present','Reliability and security of AI models and accelerators, from bit-flip attacks and fault-resilient quantization to FPGA design and hardware Trojan detection.'],
+['AI/ML Systems Intern','Nokia Bell Labs, New Jersey','June to August 2026','KV-cache compression for long-context language models, with custom Triton kernels and batched decoding on GPUs.'],
+['Project Scientist I','Central Scientific Instruments Organisation, CSIR, Chandigarh','January to July 2024','IoT sensor networks for soil health, with node and gateway algorithms running on ESP32 boards and Raspberry Pi. Coordinated deliverables for the CSIR Agri-mission.'],
+['Signals of Opportunity Intern','Muon Space, Boulder','May to August 2023','Extracted land surface features from CYGNSS satellite delay-Doppler maps using singular value decomposition, and began an autoencoder model in TensorFlow.'],
+['Graduate Student Assistant','University of Colorado Boulder','June to August 2023','Guided 20 students through real-time embedded systems and embedded machine vision courses under Prof. Sam Siewert.'],
+['Graduate Research Assistant','Colorado Center for Astrodynamics Research, CU Boulder','July 2022 to May 2023','Automated the detection of GNSS reflections from inland water in Spire Global satellite data, validated with Sentinel-1 and Sentinel-2.'],
+['Research Trainee','Space Applications Centre, ISRO, Ahmedabad','June to September 2020','Super-resolution of land surface temperature images from 1 km to 30 m using random forests and convolutional networks.'],
+['Project Intern','Centre for Air Borne Systems, DRDO, Bengaluru','May to June 2019','Built an ARINC 429 communication simulator in C# for aircraft navigation data.']
+].map(([r,o,d,t])=>`<div class="job"><div><h3>${r}</h3><p>${o}</p></div><div><strong>${d}</strong><p>${t}</p></div></div>`).join('');
+}</script>
+</body></html>
