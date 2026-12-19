@@ -23,7 +23,7 @@ p{margin:0;max-width:66ch}a{color:inherit;text-underline-offset:3px}
 nav{display:flex;gap:clamp(18px,2.6vw,32px);overflow-x:auto;scrollbar-width:none}nav a{flex:none;padding:15px 0 12px;font-weight:600;text-decoration:none;border-bottom:4px solid transparent}nav a:hover{border-color:#20335b40}nav a[aria-current]{border-color:var(--mark)}nav a:focus-visible{outline-offset:-3px}
 nav .me{margin-left:auto;font-family:"Familjen Grotesk",sans-serif}@media(max-width:1040px){nav .me{display:none}}
 .top{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(36px,5vw,72px);align-items:center}
-.intro{display:grid;gap:20px}.intro p{font-size:19px}.links{display:flex;flex-wrap:wrap;gap:4px 22px}.links a{padding:9px 0;font-weight:600;overflow-wrap:anywhere}
+.intro{display:grid;gap:20px}.intro p{font-size:19px}.face{width:clamp(140px,15vw,180px);height:auto;aspect-ratio:1;border-radius:50%;object-fit:cover;display:block}.links{display:flex;flex-wrap:wrap;gap:4px 22px}.links a{padding:9px 0;font-weight:600;overflow-wrap:anywhere}
 .pkg{position:relative;padding:22px;--p:repeating-linear-gradient(90deg,transparent 0 10px,#8099d2 10px 22px,transparent 22px 32px)}
 .pkg::before{content:"";position:absolute;inset:0 44px;background:var(--p)}
 .pkg::after{content:"";position:absolute;inset:44px 0;background:repeating-linear-gradient(transparent 0 10px,#8099d2 10px 22px,transparent 22px 32px)}
@@ -45,7 +45,7 @@ nav .me{margin-left:auto;font-family:"Familjen Grotesk",sans-serif}@media(max-wi
 <main>
 <div data-v="home"><section class="band field hero">
 <div class="top">
-<div class="intro"><h1>Swastik Bimal Bhattacharya</h1>
+<div class="intro"><img class="face" src="swastik-bhattacharya-headshot.jpg" width="640" height="640" alt="Swastik Bimal Bhattacharya, smiling, in glasses and a floral shirt"><h1>Swastik Bimal Bhattacharya</h1>
 <p>I study how AI models and the chips that run them fail, and how to build ones that hold up. My work covers bit-flip attacks on language models, fault-resilient accelerators and efficient long-context inference.</p>
 <p><strong>Current Position:</strong> PhD Candidate in Electrical Engineering at The University of Texas at Dallas</p>
 <div class="links"><a href="mailto:SwastikBimal.Bhattacharya@utdallas.edu">SwastikBimal.Bhattacharya@utdallas.edu</a><a href="https://www.linkedin.com/in/swastik-bhattacharya/">LinkedIn</a><a href="https://scholar.google.com/citations?user=FsyA6lAAAAAJ&amp;hl=en">Google Scholar</a><a href="https://orcid.org/0000-0003-2904-9388">ORCID</a></div></div>
