@@ -43,7 +43,38 @@ nav .me{margin-left:auto;font-family:"Familjen Grotesk",sans-serif}@media(max-wi
 </style>
 <header class="bar"><nav id="tabs" aria-label="Pages"><a href="#home">Home</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#outside-the-lab">Outside the lab</a><a href="#contact">Contact</a><a class="me" href="#home" hidden>Swastik Bimal Bhattacharya</a></nav></header>
 <main>
-<div data-v="home"><section class="band field hero">
+<div data-v="home">
+<style>
+.utd{position:relative;height:clamp(96px,13vw,140px);overflow:hidden;display:flex;align-items:center;padding:0 max(16px,5vw,calc(50vw - 620px));background:var(--field)}
+.utd svg{position:absolute;inset:0;width:100%;height:100%;opacity:.5}
+.utd p{position:relative;font:600 clamp(21px,2.6vw,30px)/1.15 "Familjen Grotesk",system-ui,sans-serif;max-width:13em}
+@media(max-width:700px){.utd svg{opacity:.28}}
+.hero{padding-block:clamp(32px,4vw,52px)}
+</style>
+<div class="utd"><svg viewBox="0 0 1440 160" preserveAspectRatio="xMaxYMax slice" aria-hidden="true"><path fill="#b7c7ec" d="M560 66h170v46h-170z"/>
+<path stroke="#eef2fb" stroke-width="5" stroke-dasharray="11 6" d="M568 78h154M568 93h154"/>
+<path fill="#b7c7ec" d="M745 50h120v62h-120z"/>
+<path stroke="#eef2fb" stroke-width="5" stroke-dasharray="11 6" d="M753 62h104M753 77h104M753 92h104"/>
+<path fill="#b7c7ec" d="M880 72h110v40h-110z"/>
+<path stroke="#eef2fb" stroke-width="5" stroke-dasharray="11 6" d="M888 84h94M888 99h94"/>
+<path fill="#b7c7ec" d="M1135 68h120v44h-120z"/>
+<path stroke="#eef2fb" stroke-width="5" stroke-dasharray="11 6" d="M1143 80h104M1143 95h104"/>
+<path fill="#b7c7ec" d="M1270 54h170v58h-170z"/>
+<path stroke="#eef2fb" stroke-width="5" stroke-dasharray="11 6" d="M1278 66h154M1278 81h154M1278 96h154"/>
+<path fill="#dce5f7" d="M0 112h1440v48H0z"/>
+<path fill="#93abdf" d="M1044 114h32L1180 160h-240z"/><path stroke="#fff" stroke-width="2" opacity=".8" d="M1042 124h30M1020 136h52M1056 148h66"/>
+<g fill="none" stroke="#4263b0" stroke-width="2.5"><path d="M1008 114V70a52 44 0 0 1 104 0v44M1008 70h104M1030 114V35M1060 114V26M1090 114V35M1015 49h90"/></g>
+<path stroke="#546488" stroke-width="2.5" d="M968 114v-14"/><path fill="#8099d2" d="M968 66q19 19 12 38h-25q-6-20 12-38z"/>
+<path stroke="#546488" stroke-width="2.5" d="M1152 114v-14"/><path fill="#8099d2" d="M1152 66q19 19 12 38h-25q-6-20 12-38z"/>
+<path stroke="#546488" stroke-width="3.1" d="M914 121v-17"/><path fill="#8099d2" d="M914 60q23 23 16 48h-31q-8-25 16-48z"/>
+<path stroke="#546488" stroke-width="3.1" d="M1206 121v-17"/><path fill="#8099d2" d="M1206 60q23 23 16 48h-31q-8-25 16-48z"/>
+<path stroke="#546488" stroke-width="3.8" d="M848 128v-21"/><path fill="#8099d2" d="M848 53q29 29 19 60h-38q-10-31 19-60z"/>
+<path stroke="#546488" stroke-width="3.8" d="M1272 128v-21"/><path fill="#8099d2" d="M1272 53q29 29 19 60h-38q-10-31 19-60z"/>
+<path stroke="#546488" stroke-width="4.6" d="M766 135v-26"/><path fill="#8099d2" d="M766 45q35 35 23 72h-46q-12-37 23-72z"/>
+<path stroke="#546488" stroke-width="4.6" d="M1354 135v-26"/><path fill="#8099d2" d="M1354 45q35 35 23 72h-46q-12-37 23-72z"/>
+<path stroke="#546488" stroke-width="5.6" d="M670 142v-31"/><path fill="#8099d2" d="M670 33q42 42 28 87h-56q-14-45 28-87z"/>
+<path stroke="#546488" stroke-width="5.6" d="M1450 142v-31"/><path fill="#8099d2" d="M1450 33q42 42 28 87h-56q-14-45 28-87z"/></svg><p>The University of<br>Texas at Dallas</p></div>
+<section class="band field hero">
 <div class="top">
 <div class="intro"><h1>Swastik Bimal Bhattacharya</h1>
 <p>I study how AI models and the chips that run them fail, and how to build ones that hold up. My work covers bit-flip attacks on language models, fault-resilient accelerators and efficient long-context inference.</p>
@@ -172,7 +203,7 @@ input,textarea{font:400 17px/1.5 "Source Sans 3",system-ui,sans-serif;color:var(
 .act{display:flex;flex-wrap:wrap;gap:12px}.act>*{min-height:48px;padding:9px 22px;border:2px solid var(--ink);border-radius:24px;font-weight:600;text-decoration:none;background:#fff;color:var(--ink)}.act a{background:var(--ink);color:#fff}
 #note{min-height:1.6em}
 footer{border-top:1px solid var(--line);padding:20px max(16px,5vw,calc(50vw - 620px))}
-@media(min-width:861px){.hero{min-height:calc(100vh - 124px);display:grid;align-items:center}}
+@media(min-width:861px){.hero{min-height:calc(100vh - 264px);display:grid;align-items:center}}
 @media(max-width:800px){.ct{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band field"><div class="ct"><div><h2>Contact</h2><p>Have a research question, a collaboration in mind or an opportunity to share? Write me a message.</p>
