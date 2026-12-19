@@ -56,6 +56,7 @@ dialog{border:0;border-radius:12px;padding:0 16px 16px;background:#fff;max-width
 #fig-close{position:sticky;top:8px;left:0;margin:8px 0;min-height:44px;padding:0 18px;border:2px solid var(--ink);border-radius:22px;background:#fff;color:var(--ink)}
 .go{display:flex;flex-wrap:wrap;gap:6px 24px}
 .pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}.pair .card{display:flex;flex-direction:column;gap:12px}.pair h3{font-size:26px}.pair .big{font-size:clamp(52px,6.4vw,80px);margin-top:10px}.pair .card>:last-child{margin-top:auto;padding-top:6px}
+.collab{margin-top:28px}.collab>h3{font-size:30px;margin-bottom:22px}.collab h4{font:600 26px/1.2 "Familjen Grotesk",system-ui,sans-serif;margin:0}.collab .ico{margin-bottom:4px}.with{font-weight:600;color:var(--mark)}
 .trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.trio .big{font-size:clamp(32px,4.6vw,56px)}
 .now{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin:32px 0 0;padding:0;list-style:none}.now h3{margin-bottom:8px}.ico{display:block;width:76px;height:76px;margin-bottom:18px;fill:none;stroke:var(--ink);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
 @media(max-width:760px){.pair{grid-template-columns:minmax(0,1fr)}}
@@ -84,6 +85,10 @@ dialog{border:0;border-radius:12px;padding:0 16px 16px;background:#fff;max-width
 <path d="M150 118L322 398L498 182" fill="none" stroke="#466cbe" stroke-width="5"/><ellipse cx="322" cy="399" rx="30" ry="8" fill="none" stroke="#466cbe" stroke-width="4"/>
 <use href="#sat" transform="translate(144 100) rotate(-18) scale(1.25)"/><use href="#sat" transform="translate(508 168) rotate(14)"/>
 <g font-family="Source Sans 3,sans-serif" font-size="19" font-weight="600" fill="#20335b"><text x="84" y="44">Navigation satellite</text><text x="452" y="122">Receiver</text></g></svg></div>
+<div class="collab"><h3>Collaborations</h3><div class="pair">
+<div class="card"><svg class="ico" viewBox="0 0 72 72" aria-hidden="true"><path d="M20 12V5M32 12V5M44 12V5M20 59v-7M12 20H5M12 32H5M12 44H5M59 20h-7"/><rect x="12" y="12" width="40" height="40" rx="5" fill="#dce5f7"/><path d="M19 34h6l4-11 6 18 4-11h6" stroke="var(--cop)"/><path d="M52 34l14 5v11c0 9-7 14-14 17-7-3-14-8-14-17V39z" fill="var(--mark)"/><path d="M45.500 51l5 5 9-10" stroke="#fff" stroke-width="3"/></svg><h4>BARE-AI</h4><p class="with">With the University of Florida, Gainesville</p><p>Lightweight monitors built into an AI accelerator watch each layer as it runs, so bit-flip attacks can be caught, traced to a layer and repaired during inference. Detection reaches up to 98% accuracy on vision models, for under 3% extra energy and 4% extra chip area.</p><p class="go"><a href="https://arxiv.org/abs/2610.08739">Read the paper on arXiv</a></p></div>
+<div class="card"><svg class="ico" viewBox="0 0 72 72" aria-hidden="true"><path d="M48 6v5M66 24h-5M61 11l-4 4M35 11l4 4"/><circle cx="48" cy="24" r="9" fill="#b7c7ec"/><path d="M18 44a11 11 0 0 1 1-22 15 15 0 0 1 28 4 9.500 9.500 0 0 1 1 18z" fill="#dce5f7"/><path d="M8 66V58h11v-5h11v7h11v-4h11v6h12v4z" fill="var(--mark)"/></svg><h4>Weather PTQ</h4><p class="with">With the University of Michigan, Ann Arbor</p><p>AI weather models forecast well but are expensive to run. We lowered the numerical precision of two of them, DLWP and FourCastNet, without retraining, and measured how 60-hour forecasts held up. Reducing the precision of the weights caused most of the lost skill.</p><p class="go"><a href="https://arxiv.org/abs/2610.02511">Read the paper on arXiv</a><a href="https://doi.org/10.5281/zenodo.21969498">Get the code on Zenodo</a></p></div>
+</div></div>
 </div></section>
 
 
