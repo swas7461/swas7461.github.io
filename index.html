@@ -50,7 +50,10 @@ nav .me{margin-left:auto;font-family:"Familjen Grotesk",sans-serif}@media(max-wi
 @media(hover:hover){.card:hover{transform:translateY(-8px);box-shadow:0 18px 30px #20335b38}}
 .earth{padding:0;overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.earth>div{padding:clamp(22px,3vw,38px);display:grid;gap:12px;align-content:center}.earth svg{width:100%;height:100%;min-height:320px;display:block}
 .big{font:600 clamp(60px,9vw,108px)/.95 "Familjen Grotesk",sans-serif;color:var(--mark)}
-figure{margin:0 auto;width:100%;max-width:360px}figure img{display:block;width:100%;height:auto;background:#fff;border:1px solid var(--line);border-radius:8px;padding:8px}figcaption{margin-top:8px;font-size:14px;line-height:1.45;color:var(--soft)}
+figure{margin:0 auto;width:100%;max-width:440px}figure img{display:block;width:100%;height:auto}figcaption{margin-top:8px;font-size:14px;line-height:1.45;color:var(--soft)}
+#fig-open{display:block;width:100%;padding:8px;background:#fff;border:1px solid var(--line);border-radius:8px;cursor:zoom-in}
+dialog{border:0;border-radius:12px;padding:0 16px 16px;background:#fff;max-width:min(96vw,1180px);max-height:94vh;overflow:auto}dialog::backdrop{background:#20335bb3}dialog img{display:block;width:100%;min-width:760px;height:auto}
+#fig-close{position:sticky;top:8px;left:0;margin:8px 0;min-height:44px;padding:0 18px;border:2px solid var(--ink);border-radius:22px;background:#fff;color:var(--ink)}
 .go{display:flex;flex-wrap:wrap;gap:6px 24px}
 .trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.trio .big{font-size:clamp(32px,4.6vw,56px)}
 .now{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin:32px 0 0;padding:0;list-style:none}.now h3{margin-bottom:8px}.ico{display:block;width:76px;height:76px;margin-bottom:18px;fill:none;stroke:var(--ink);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
@@ -64,7 +67,7 @@ figure{margin:0 auto;width:100%;max-width:360px}figure img{display:block;width:1
 <li class="card"><svg class="ico" viewBox="0 0 72 72" aria-hidden="true"><path d="M22 14V6M36 14V6M50 14V6M22 66v-8M36 66v-8M50 66v-8M14 22H6M14 36H6M14 50H6M66 22h-8M66 36h-8M66 50h-8"/><rect x="14" y="14" width="44" height="44" rx="5" fill="#dce5f7"/><g stroke="none"><circle cx="44" cy="27" r="11" fill="#b7c7ec"/><circle cx="44" cy="27" r="7" fill="var(--cop)"/><circle cx="44" cy="27" r="3.500" fill="var(--mark)"/></g><path d="M20 51h8c4 0 4-12 8-12s4 8 8 10 5 2 8 2"/></svg><h3>Detecting hardware trojans through thermal transients</h3><p>Building a thermal dataset of AI accelerators, so that hidden malicious circuits can be detected from unusual heat signatures.</p></li></ul></section>
 <section class="band" style="border-top:1px solid var(--line)"><h2>Past Projects</h2><div class="res">
 <div class="row card"><div><h3>AttentionBreaker</h3><p>An evolutionary search that finds the handful of bits a model cannot afford to lose. Three flips take LLaMA3-8B from 67.3% to 0% on the MMLU benchmark. LLaMA3.3-70B falls from 86% to 0% with one.</p><p class="go"><a href="https://openreview.net/forum?id=2ekgTdBOZo">Read the paper in TMLR</a><a href="https://github.com/swas7461/attention_breaker">View the code on GitHub</a></p></div>
-<figure><img src="attentionbreaker-fig1.png" width="1016" height="742" alt="Line chart of bit-flips against model loss and accuracy for LLaMA3-8B-Instruct. At the third bit-flip, accuracy falls from about 67% to 0% and loss jumps from about 2 to 13."><figcaption>Attack on LLaMA3-8B-Instruct (8-bit), MMLU benchmark. Figure 1 from <a href="https://arxiv.org/abs/2411.13757">Das et al., arXiv:2411.13757</a>, <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>, cropped</figcaption></figure></div>
+<figure><button id="fig-open" type="button" aria-label="Enlarge the bit-flip attack figure"><img src="attentionbreaker-bfa.png" width="1423" height="844" alt="Three-part diagram of a transformer, its multi-head attention, and a bit-flip attack: an attacker corrupts one value in the query weight matrix, and the error spreads through the attention matrix to give an incorrect attention output"></button><figcaption>Bit-flip attack on a transformer. Select the figure to enlarge it. Figure 2 from <a href="https://arxiv.org/abs/2411.13757">Das et al., arXiv:2411.13757</a>, <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a></figcaption></figure></div>
 <div class="row card"><div><h3>Accelerators that tolerate faults</h3><p>ResCiM is a floating-point compute-in-memory accelerator designed around its most fault-sensitive computation stages. ResFP4 carries the same goal into 4-bit quantization, using outlier-aware scaling to keep language models accurate on faulty hardware.</p><p><a href="https://doi.org/10.1109/TCASAI.2026.3699496">Read the ResCiM paper in IEEE TCAS-AI</a></p></div>
 <div><div class="big">49×</div><p>lower accuracy degradation, at best, under single-adder faults in a 4096-MAC architecture</p></div></div>
 <div class="row card"><div><h3>Longer context in less memory</h3><p>At Nokia Bell Labs I built a training-free way to compress the KV-cache using signal processing: an adaptive cosine transform for storage and Haar wavelets to route attention. It runs at 128K context lengths while staying competitive on long-context benchmarks.</p></div>
@@ -168,6 +171,7 @@ footer{border-top:1px solid var(--line);padding:20px max(16px,5vw,calc(50vw - 62
 <div class="act"><a id="msg-send" href="mailto:SwastikBimal.Bhattacharya@utdallas.edu">Open in my email</a><button id="msg-copy" type="button">Copy message</button></div>
 <p id="note" class="soft" role="status">Your email app opens with this message filled in, ready for you to send.</p></form></div></section>
 </div>
+<dialog id="fig" aria-label="Bit-flip attack figure"><button id="fig-close" type="button">Close</button><img src="attentionbreaker-bfa.png" width="1423" height="844" alt="Three-part diagram of a transformer, its multi-head attention, and a bit-flip attack: an attacker corrupts one value in the query weight matrix, and the error spreads through the attention matrix to give an incorrect attention output"></dialog>
 </main>
 <footer>Swastik Bimal Bhattacharya, Richardson, Texas</footer>
 
@@ -209,6 +213,9 @@ $('blog').innerHTML=[
 ['Bengaluru','Summer 2019','A few weeks with aircraft navigation data at DRDO.'],
 ['Surat','2017 to 2021','College years at SVNIT, with plenty of music on the side.']
 ].map(([h,d,t,src,alt],i)=>`<article style="--t:${[-1.6,1.1,-.7,1.5,-1.2,.8][i%6]}deg;--pic:${['#e6ecf9','#eff3fb','#e9eefa','#f3f6fc','#e2e9f8','#ecf1fb'][i%6]}"><div class="pic">${src?`<img src="${src}" alt="${alt||h}" loading="lazy">`:'Photo coming soon'}</div><h3>${h}</h3><p>${t}</p><time>${d}</time></article>`).join('');
+
+// Enlarge the paper figure
+$('fig-open').onclick=()=>$('fig').showModal();$('fig-close').onclick=()=>$('fig').close();$('fig').onclick=e=>{if(e.target==$('fig'))$('fig').close()};
 
 // Tabs: the address hash picks the page
 const views=[...document.querySelectorAll('[data-v]')];
