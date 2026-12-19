@@ -105,7 +105,7 @@ dialog{border:0;border-radius:12px;padding:0 16px 16px;background:#fff;max-width
 .job::before{content:"";position:absolute;left:calc(var(--x) - 1.5px);top:0;bottom:0;width:3px;background:var(--cop)}.job:first-child::before{top:32px}.job:last-child::before{bottom:auto;height:32px}
 .job::after{content:"";position:absolute;left:calc(var(--x) - 10px);top:22px;width:20px;height:20px;box-sizing:border-box;border-radius:50%;background:#fff;border:4px solid var(--mark)}.job.cur::after{background:var(--mark);box-shadow:0 0 0 5px #93abdf66}
 .job time{padding-top:20px;text-align:right;font:600 17px/1.35 "Familjen Grotesk",sans-serif;color:var(--mark)}
-.job .card{padding:20px 26px 22px}.job .card:hover{transform:translateY(-4px);box-shadow:0 10px 20px #20335b2e}.job h3{font-size:21px}.job p{max-width:72ch;margin-top:6px}.job .org{font-weight:600;margin-top:2px}
+.job .card{padding:20px 26px 22px}.job .card:hover{transform:translateY(-4px);box-shadow:0 10px 20px #20335b2e}.job h3{font-size:21px}.job p{max-width:72ch;margin-top:6px}.job .org{font-weight:600;margin-top:2px}.job .adv{margin-top:2px}
 @media(max-width:700px){.job{--x:10px;grid-template-columns:minmax(0,1fr);gap:8px;padding-left:36px}.job time{padding:0;text-align:left}.job::after{top:1px}.job:first-child::before{top:11px}.job:last-child::before{height:11px}}
 </style>
 <section class="band field"><h2>Experience</h2><ol class="jobs" id="jobs"></ol></section>
@@ -234,14 +234,14 @@ scrollTo(0,0)};
 addEventListener('hashchange',show);show();
 
 $('jobs').innerHTML=[
-['Research Assistant','Erik Jonsson School of Engineering and Computer Science, UT Dallas','August 2024 to present','Reliability and security of AI models and accelerators, from bit-flip attacks and fault-resilient quantization to FPGA design and hardware Trojan detection.'],
+['Research Assistant','Erik Jonsson School of Engineering and Computer Science, UT Dallas','August 2024 to present','Reliability and security of AI models and accelerators, from bit-flip attacks and fault-resilient quantization to FPGA design and hardware Trojan detection.','Prof. Kanad Basu'],
 ['AI/ML Systems Intern','Nokia Bell Labs, New Jersey','June to August 2026','KV-cache compression for long-context language models, with custom Triton kernels and batched decoding on GPUs.'],
 ['Project Scientist I','Central Scientific Instruments Organisation, CSIR, Chandigarh','January to July 2024','IoT sensor networks for soil health, with node and gateway algorithms running on ESP32 boards and Raspberry Pi. Coordinated deliverables for the CSIR Agri-mission.'],
 ['Signals of Opportunity Intern','Muon Space, Boulder','May to August 2023','Extracted land surface features from CYGNSS satellite delay-Doppler maps using singular value decomposition, and began an autoencoder model in TensorFlow.'],
 ['Graduate Student Assistant','University of Colorado Boulder','June to August 2023','Guided 20 students through real-time embedded systems and embedded machine vision courses under Prof. Sam Siewert.'],
-['Graduate Research Assistant','Colorado Center for Astrodynamics Research, CU Boulder','July 2022 to May 2023','Automated the detection of GNSS reflections from inland water in Spire Global satellite data, validated with Sentinel-1 and Sentinel-2.'],
+['Graduate Research Assistant','Colorado Center for Astrodynamics Research, CU Boulder','July 2022 to May 2023','Automated the detection of GNSS reflections from inland water in Spire Global satellite data, validated with Sentinel-1 and Sentinel-2.','Prof. Jade Morton'],
 ['Research Trainee','Space Applications Centre, ISRO, Ahmedabad','June to September 2020','Super-resolution of land surface temperature images from 1 km to 30 m using random forests and convolutional networks.'],
 ['Project Intern','Centre for Air Borne Systems, DRDO, Bengaluru','May to June 2019','Built an ARINC 429 communication simulator in C# for aircraft navigation data.']
-].map(([r,o,d,t])=>`<li class="job${/present/.test(d)?' cur':''}"><time>${d}</time><div class="card"><h3>${r}</h3><p class="org">${o}</p><p>${t}</p></div></li>`).join('');
+].map(([r,o,d,t,m])=>`<li class="job${/present/.test(d)?' cur':''}"><time>${d}</time><div class="card"><h3>${r}</h3><p class="org">${o}</p>${m?`<p class="adv">Advisor: ${m}</p>`:''}<p>${t}</p></div></li>`).join('');
 }</script>
 </body></html>
