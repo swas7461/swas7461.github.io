@@ -47,21 +47,21 @@ nav .me{margin-left:auto;font-family:"Familjen Grotesk",sans-serif}@media(max-wi
 .big{font:600 clamp(60px,9vw,108px)/.95 "Familjen Grotesk",sans-serif;color:var(--mark)}
 .bars{display:grid;gap:14px}.bars b{display:block;height:30px;background:var(--cop);margin-top:4px;border-radius:0 15px 15px 0}.bars b.z{width:4px;background:var(--red)}
 .trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.trio .big{font-size:clamp(32px,4.6vw,56px)}
-.now{margin:0;padding:0;list-style:none;columns:2;column-gap:clamp(32px,5vw,72px)}.now li{break-inside:avoid;padding-bottom:18px}
-@media(max-width:700px){.row{grid-template-columns:minmax(0,1fr)}.now{columns:1}}
+.now{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px clamp(32px,5vw,72px);margin:32px 0 0;padding:0;list-style:none}.now h3{margin-bottom:8px}
+@media(max-width:700px){.row{grid-template-columns:minmax(0,1fr)}.now{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="band"><h2>Research</h2><div class="res">
+<section class="band field"><h2>What I am working on</h2><ul class="now">
+<li><h3>FPGA accelerators for emerging architectures</h3><p>Designing hardware for new kinds of neural networks, including CoFrNets, to study efficient mapping, parallel execution and faster inference.</p></li>
+<li><h3>Weak points in new foundation models</h3><p>Tracing how faults spread through KANs, CoFrNets, LLaDA, Hyena and JEPA, finding their critical failure modes and looking for defenses.</p></li>
+<li><h3>Automated analog circuit verification</h3><p>Developing a team of LLM agents that reads a specification, plans the tests, runs SPICE simulations and checks the waveforms.</p></li>
+<li><h3>Spotting hardware Trojans by their heat</h3><p>Building a thermal dataset of AI accelerators, so that hidden malicious circuits can be detected from unusual heat signatures.</p></li></ul></section>
+<section class="band" style="border-top:1px solid var(--line)"><h2>What I have done</h2><div class="res">
 <div class="row"><div><h3>Breaking language models with a few flipped bits</h3><p>AttentionBreaker is an evolutionary search that finds the handful of bits a model cannot afford to lose. Three flips take LLaMA3-8B from 67.3% to 0% on the MMLU benchmark. LLaMA3.3-70B falls from 86% to 0% with one.</p><p><a href="https://openreview.net/forum?id=2ekgTdBOZo">Read the paper in TMLR</a></p></div>
 <div class="bars"><div>LLaMA3-8B, intact: 67.3%<b style="width:67.3%"></b></div><div>After 3 bit-flips: 0%<b class="z"></b></div><div>LLaMA3.3-70B, intact: 86%<b style="width:86%"></b></div><div>After 1 bit-flip: 0%<b class="z"></b></div></div></div>
 <div class="row"><div><h3>Accelerators that tolerate faults</h3><p>ResCiM is a floating-point compute-in-memory accelerator designed around its most fault-sensitive computation stages. ResFP4 carries the same goal into 4-bit quantization, using outlier-aware scaling to keep language models accurate on faulty hardware.</p><p><a href="https://doi.org/10.1109/TCASAI.2026.3699496">Read the ResCiM paper in IEEE TCAS-AI</a></p></div>
 <div><div class="big">49×</div><p>lower accuracy degradation, at best, under single-adder faults in a 4096-MAC architecture</p></div></div>
 <div class="row"><div><h3>Longer context in less memory</h3><p>At Nokia Bell Labs I built a training-free way to compress the KV-cache using signal processing: an adaptive cosine transform for storage and Haar wavelets to route attention. It runs at 128K context lengths while staying competitive on long-context benchmarks.</p></div>
 <div class="trio"><div><div class="big">11.7×</div>fewer attention scoring computations, at best</div><div><div class="big">1.7×</div>faster decoding than leading baselines, at best</div><div><div class="big">40.1%</div>less peak GPU memory at 64K context</div></div></div>
-<div><h3 style="font-size:26px;margin-bottom:18px">What I am working on now</h3><ul class="now">
-<li>FPGA accelerators for emerging neural architectures, including CoFrNets</li>
-<li>Fault propagation and adversarial weaknesses in KANs, CoFrNets, LLaDA, Hyena and JEPA</li>
-<li>A multi-agent, LLM-driven framework that automates analog and mixed-signal circuit verification</li>
-<li>A thermal dataset of AI accelerators for detecting hardware Trojans by their heat signatures</li></ul></div>
 </div></section>
 
 <style>
