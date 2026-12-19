@@ -52,12 +52,12 @@ nav .me{margin-left:auto;font-family:"Familjen Grotesk",sans-serif}@media(max-wi
 .big{font:600 clamp(60px,9vw,108px)/.95 "Familjen Grotesk",sans-serif;color:var(--mark)}
 .bars{display:grid;gap:14px}.bars b{display:block;height:30px;background:var(--cop);margin-top:4px;border-radius:0 15px 15px 0}.bars b.z{width:4px;background:var(--red)}
 .trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.trio .big{font-size:clamp(32px,4.6vw,56px)}
-.now{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;margin:32px 0 0;padding:0;list-style:none}.now h3{margin-bottom:8px}
+.now{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin:32px 0 0;padding:0;list-style:none}.now h3{margin-bottom:8px}
+@media(max-width:900px){.now{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:480px){.trio{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:700px){.earth{grid-template-columns:minmax(0,1fr)}.earth svg{height:auto;min-height:0}.row{grid-template-columns:minmax(0,1fr)}.now{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){.earth{grid-template-columns:minmax(0,1fr)}.earth svg{height:auto;min-height:0}.row{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band field"><h2>Current Projects</h2><ul class="now">
-<li class="card"><h3>FPGA accelerators for emerging architectures</h3><p>Designing hardware for new kinds of neural networks, including CoFrNets, to study efficient mapping, parallel execution and faster inference.</p></li>
 <li class="card"><h3>Weak points in new foundation models</h3><p>Tracing how faults spread through KANs, CoFrNets, LLaDA, Hyena and JEPA, finding their critical failure modes and looking for defenses.</p></li>
 <li class="card"><h3>Automated analog circuit verification</h3><p>Developing a team of LLM agents that reads a specification, plans the tests, runs SPICE simulations and checks the waveforms.</p></li>
 <li class="card"><h3>Spotting hardware Trojans by their heat</h3><p>Building a thermal dataset of AI accelerators, so that hidden malicious circuits can be detected from unusual heat signatures.</p></li></ul></section>
