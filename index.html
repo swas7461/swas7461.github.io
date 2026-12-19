@@ -42,35 +42,32 @@ nav .me{margin-left:auto;font-family:"Familjen Grotesk",sans-serif}@media(max-wi
 
 <div data-v="research">
 <style>
-.res{display:grid;gap:clamp(40px,5vw,64px);margin-top:36px}.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px clamp(32px,5vw,72px);align-items:center}
-.row>div:first-child{display:grid;gap:12px}.row h3{font-size:26px}
+.res{display:grid;gap:28px;margin-top:32px}.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px clamp(32px,5vw,72px);align-items:center}
+.row>div:first-child{display:grid;gap:12px}.row h3,.earth h3{font-size:26px}
+.card{position:relative;background:#f7f9fe;border-radius:14px;padding:clamp(22px,3vw,38px);box-shadow:0 3px 8px #20335b24;transition:transform .2s ease-out,box-shadow .2s ease-out}
+.card::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;border:1px solid #c9d4ec;box-shadow:inset 3px 3px 1px #fff,inset -4px -4px 2px #c9d4ec}
+.card:focus-within{transform:translateY(-8px);box-shadow:0 18px 30px #20335b38}
+@media(hover:hover){.card:hover{transform:translateY(-8px);box-shadow:0 18px 30px #20335b38}}
+.earth{padding:0;overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.earth>div{padding:clamp(22px,3vw,38px);display:grid;gap:12px;align-content:center}.earth svg{width:100%;height:100%;min-height:320px;display:block}
 .big{font:600 clamp(60px,9vw,108px)/.95 "Familjen Grotesk",sans-serif;color:var(--mark)}
 .bars{display:grid;gap:14px}.bars b{display:block;height:30px;background:var(--cop);margin-top:4px;border-radius:0 15px 15px 0}.bars b.z{width:4px;background:var(--red)}
 .trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.trio .big{font-size:clamp(32px,4.6vw,56px)}
-.now{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px clamp(32px,5vw,72px);margin:32px 0 0;padding:0;list-style:none}.now h3{margin-bottom:8px}
-@media(max-width:700px){.row{grid-template-columns:minmax(0,1fr)}.now{grid-template-columns:minmax(0,1fr)}}
+.now{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;margin:32px 0 0;padding:0;list-style:none}.now h3{margin-bottom:8px}
+@media(max-width:700px){.earth{grid-template-columns:minmax(0,1fr)}.earth svg{height:auto;min-height:0}.row{grid-template-columns:minmax(0,1fr)}.now{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band field"><h2>Current Projects</h2><ul class="now">
-<li><h3>FPGA accelerators for emerging architectures</h3><p>Designing hardware for new kinds of neural networks, including CoFrNets, to study efficient mapping, parallel execution and faster inference.</p></li>
-<li><h3>Weak points in new foundation models</h3><p>Tracing how faults spread through KANs, CoFrNets, LLaDA, Hyena and JEPA, finding their critical failure modes and looking for defenses.</p></li>
-<li><h3>Automated analog circuit verification</h3><p>Developing a team of LLM agents that reads a specification, plans the tests, runs SPICE simulations and checks the waveforms.</p></li>
-<li><h3>Spotting hardware Trojans by their heat</h3><p>Building a thermal dataset of AI accelerators, so that hidden malicious circuits can be detected from unusual heat signatures.</p></li></ul></section>
+<li class="card"><h3>FPGA accelerators for emerging architectures</h3><p>Designing hardware for new kinds of neural networks, including CoFrNets, to study efficient mapping, parallel execution and faster inference.</p></li>
+<li class="card"><h3>Weak points in new foundation models</h3><p>Tracing how faults spread through KANs, CoFrNets, LLaDA, Hyena and JEPA, finding their critical failure modes and looking for defenses.</p></li>
+<li class="card"><h3>Automated analog circuit verification</h3><p>Developing a team of LLM agents that reads a specification, plans the tests, runs SPICE simulations and checks the waveforms.</p></li>
+<li class="card"><h3>Spotting hardware Trojans by their heat</h3><p>Building a thermal dataset of AI accelerators, so that hidden malicious circuits can be detected from unusual heat signatures.</p></li></ul></section>
 <section class="band" style="border-top:1px solid var(--line)"><h2>Past Projects</h2><div class="res">
-<div class="row"><div><h3>Breaking language models with a few flipped bits</h3><p>AttentionBreaker is an evolutionary search that finds the handful of bits a model cannot afford to lose. Three flips take LLaMA3-8B from 67.3% to 0% on the MMLU benchmark. LLaMA3.3-70B falls from 86% to 0% with one.</p><p><a href="https://openreview.net/forum?id=2ekgTdBOZo">Read the paper in TMLR</a></p></div>
+<div class="row card"><div><h3>Breaking language models with a few flipped bits</h3><p>AttentionBreaker is an evolutionary search that finds the handful of bits a model cannot afford to lose. Three flips take LLaMA3-8B from 67.3% to 0% on the MMLU benchmark. LLaMA3.3-70B falls from 86% to 0% with one.</p><p><a href="https://openreview.net/forum?id=2ekgTdBOZo">Read the paper in TMLR</a></p></div>
 <div class="bars"><div>LLaMA3-8B, intact: 67.3%<b style="width:67.3%"></b></div><div>After 3 bit-flips: 0%<b class="z"></b></div><div>LLaMA3.3-70B, intact: 86%<b style="width:86%"></b></div><div>After 1 bit-flip: 0%<b class="z"></b></div></div></div>
-<div class="row"><div><h3>Accelerators that tolerate faults</h3><p>ResCiM is a floating-point compute-in-memory accelerator designed around its most fault-sensitive computation stages. ResFP4 carries the same goal into 4-bit quantization, using outlier-aware scaling to keep language models accurate on faulty hardware.</p><p><a href="https://doi.org/10.1109/TCASAI.2026.3699496">Read the ResCiM paper in IEEE TCAS-AI</a></p></div>
+<div class="row card"><div><h3>Accelerators that tolerate faults</h3><p>ResCiM is a floating-point compute-in-memory accelerator designed around its most fault-sensitive computation stages. ResFP4 carries the same goal into 4-bit quantization, using outlier-aware scaling to keep language models accurate on faulty hardware.</p><p><a href="https://doi.org/10.1109/TCASAI.2026.3699496">Read the ResCiM paper in IEEE TCAS-AI</a></p></div>
 <div><div class="big">49×</div><p>lower accuracy degradation, at best, under single-adder faults in a 4096-MAC architecture</p></div></div>
-<div class="row"><div><h3>Longer context in less memory</h3><p>At Nokia Bell Labs I built a training-free way to compress the KV-cache using signal processing: an adaptive cosine transform for storage and Haar wavelets to route attention. It runs at 128K context lengths while staying competitive on long-context benchmarks.</p></div>
+<div class="row card"><div><h3>Longer context in less memory</h3><p>At Nokia Bell Labs I built a training-free way to compress the KV-cache using signal processing: an adaptive cosine transform for storage and Haar wavelets to route attention. It runs at 128K context lengths while staying competitive on long-context benchmarks.</p></div>
 <div class="trio"><div><div class="big">11.7×</div>fewer attention scoring computations, at best</div><div><div class="big">1.7×</div>faster decoding than leading baselines, at best</div><div><div class="big">40.1%</div>less peak GPU memory at 64K context</div></div></div>
-</div></section>
-
-<style>
-.earth{background:#fafbfe;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0}
-.earth>div{padding:clamp(40px,6vw,84px) clamp(16px,5vw,72px) clamp(40px,6vw,84px) max(16px,5vw,calc(50vw - 620px));display:grid;gap:16px;align-content:center}
-.earth svg{width:100%;height:100%;min-height:340px;display:block}
-@media(max-width:800px){.earth{grid-template-columns:minmax(0,1fr)}.earth svg{height:auto;min-height:0}}
-</style>
-<section class="earth" aria-labelledby="eo"><div><h2 id="eo">Before chips, satellites</h2><p>My master's thesis found surface water from orbit by listening to GPS signals bounce off it, then checked the result against Sentinel-1 radar and Sentinel-2 optical images.</p><p>I have also used machine learning to sharpen thermal images from 1 km to 30 m detail and to rebuild hyperspectral bands from multispectral ones.</p></div>
+<div class="earth card"><div><h3>Before chips, satellites</h3><p>My master's thesis found surface water from orbit by listening to GPS signals bounce off it, then checked the result against Sentinel-1 radar and Sentinel-2 optical images.</p><p>I have also used machine learning to sharpen thermal images from 1 km to 30 m detail and to rebuild hyperspectral bands from multispectral ones.</p></div>
 <svg viewBox="0 0 640 480" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A navigation satellite's signal reflects off a lake and is picked up by a second satellite">
 <defs><linearGradient id="s" x2="0" y2="1"><stop stop-color="#a0b4de"/><stop offset="1" stop-color="#d3dcf0"/></linearGradient><linearGradient id="w" x2="0" y2="1"><stop stop-color="#e7ecf7"/><stop offset="1" stop-color="#5a7cc5"/></linearGradient>
 <g id="sat"><path d="M-62-13h40v26h-40zM22-13h40v26H22z" fill="#869fd4" stroke="#fff" stroke-width="2"/><path d="M-49-13v26M-36-13v26M36-13v26M49-13v26M-22 0h44" stroke="#fff" stroke-width="1.5"/><path d="M-15-19h30v38h-30z" fill="#6f8dcd"/><path d="M4-19h11v38H4z" fill="#597bc5"/></g></defs>
@@ -79,7 +76,9 @@ nav .me{margin-left:auto;font-family:"Familjen Grotesk",sans-serif}@media(max-wi
 <path fill="#92a9d9" d="M0 440q110-30 210 14t430-10v36H0z"/>
 <path d="M150 118L322 398L498 182" fill="none" stroke="#466cbe" stroke-width="5"/><ellipse cx="322" cy="399" rx="30" ry="8" fill="none" stroke="#466cbe" stroke-width="4"/>
 <use href="#sat" transform="translate(144 100) rotate(-18) scale(1.25)"/><use href="#sat" transform="translate(508 168) rotate(14)"/>
-<g font-family="Source Sans 3,sans-serif" font-size="19" font-weight="600" fill="#20335b"><text x="84" y="44">Navigation satellite</text><text x="452" y="122">Receiver</text></g></svg></section>
+<g font-family="Source Sans 3,sans-serif" font-size="19" font-weight="600" fill="#20335b"><text x="84" y="44">Navigation satellite</text><text x="452" y="122">Receiver</text></g></svg></div>
+</div></section>
+
 
 </div>
 <div data-v="publications">
