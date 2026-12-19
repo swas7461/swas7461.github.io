@@ -50,12 +50,12 @@ nav .me{margin-left:auto;font-family:"Familjen Grotesk",sans-serif}@media(max-wi
 .now{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px clamp(32px,5vw,72px);margin:32px 0 0;padding:0;list-style:none}.now h3{margin-bottom:8px}
 @media(max-width:700px){.row{grid-template-columns:minmax(0,1fr)}.now{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="band field"><h2>What I am working on</h2><ul class="now">
+<section class="band field"><h2>Current Projects</h2><ul class="now">
 <li><h3>FPGA accelerators for emerging architectures</h3><p>Designing hardware for new kinds of neural networks, including CoFrNets, to study efficient mapping, parallel execution and faster inference.</p></li>
 <li><h3>Weak points in new foundation models</h3><p>Tracing how faults spread through KANs, CoFrNets, LLaDA, Hyena and JEPA, finding their critical failure modes and looking for defenses.</p></li>
 <li><h3>Automated analog circuit verification</h3><p>Developing a team of LLM agents that reads a specification, plans the tests, runs SPICE simulations and checks the waveforms.</p></li>
 <li><h3>Spotting hardware Trojans by their heat</h3><p>Building a thermal dataset of AI accelerators, so that hidden malicious circuits can be detected from unusual heat signatures.</p></li></ul></section>
-<section class="band" style="border-top:1px solid var(--line)"><h2>What I have done</h2><div class="res">
+<section class="band" style="border-top:1px solid var(--line)"><h2>Past Projects</h2><div class="res">
 <div class="row"><div><h3>Breaking language models with a few flipped bits</h3><p>AttentionBreaker is an evolutionary search that finds the handful of bits a model cannot afford to lose. Three flips take LLaMA3-8B from 67.3% to 0% on the MMLU benchmark. LLaMA3.3-70B falls from 86% to 0% with one.</p><p><a href="https://openreview.net/forum?id=2ekgTdBOZo">Read the paper in TMLR</a></p></div>
 <div class="bars"><div>LLaMA3-8B, intact: 67.3%<b style="width:67.3%"></b></div><div>After 3 bit-flips: 0%<b class="z"></b></div><div>LLaMA3.3-70B, intact: 86%<b style="width:86%"></b></div><div>After 1 bit-flip: 0%<b class="z"></b></div></div></div>
 <div class="row"><div><h3>Accelerators that tolerate faults</h3><p>ResCiM is a floating-point compute-in-memory accelerator designed around its most fault-sensitive computation stages. ResFP4 carries the same goal into 4-bit quantization, using outlier-aware scaling to keep language models accurate on faulty hardware.</p><p><a href="https://doi.org/10.1109/TCASAI.2026.3699496">Read the ResCiM paper in IEEE TCAS-AI</a></p></div>
